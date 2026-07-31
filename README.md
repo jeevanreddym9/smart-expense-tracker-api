@@ -47,7 +47,7 @@ smart-expense-tracker-api/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/jeevanreddym9/smart-expense-tracker-api.git>
 cd smart-expense-tracker-api
 ```
 
